@@ -1,5 +1,0 @@
-Region: Europe
-Subregion: Eastern Europe
-LatLng: 60, 100
-Area: 17098242
-Population: 144104080

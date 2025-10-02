@@ -1,5 +1,0 @@
-Region: Asia
-Subregion: Western Asia
-LatLng: 33, 44
-Area: 438317
-Population: 40222503

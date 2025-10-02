@@ -1,5 +1,0 @@
-Region: Oceania
-Subregion: Polynesia
-LatLng: -20, -175
-Area: 747
-Population: 105697

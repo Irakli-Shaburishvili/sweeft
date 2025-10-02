@@ -1,5 +1,0 @@
-Region: Africa
-Subregion: Eastern Africa
-LatLng: -15, 30
-Area: 752612
-Population: 18383956

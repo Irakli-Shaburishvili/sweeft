@@ -1,5 +1,0 @@
-Region: Asia
-Subregion: Southern Asia
-LatLng: 3.25, 73
-Area: 300
-Population: 540542

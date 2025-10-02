@@ -1,5 +1,0 @@
-Region: Antarctic
-Subregion: 
-LatLng: -54.5, -37
-Area: 3903
-Population: 30

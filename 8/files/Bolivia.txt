@@ -1,5 +1,0 @@
-Region: Americas
-Subregion: South America
-LatLng: -17, -65
-Area: 1098581
-Population: 11673029

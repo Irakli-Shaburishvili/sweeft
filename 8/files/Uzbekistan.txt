@@ -1,5 +1,0 @@
-Region: Asia
-Subregion: Central Asia
-LatLng: 41, 64
-Area: 447400
-Population: 34232050

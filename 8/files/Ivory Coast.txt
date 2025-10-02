@@ -1,5 +1,0 @@
-Region: Africa
-Subregion: Western Africa
-LatLng: 8, -5
-Area: 322463
-Population: 26378275

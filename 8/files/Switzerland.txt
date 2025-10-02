@@ -1,5 +1,0 @@
-Region: Europe
-Subregion: Western Europe
-LatLng: 47, 8
-Area: 41284
-Population: 8654622

@@ -1,5 +1,0 @@
-Region: Asia
-Subregion: Eastern Asia
-LatLng: 22.267, 114.188
-Area: 1104
-Population: 7500700

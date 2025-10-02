@@ -1,5 +1,0 @@
-Region: Africa
-Subregion: Middle Africa
-LatLng: 15, 19
-Area: 1284000
-Population: 16425859

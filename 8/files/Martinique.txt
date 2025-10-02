@@ -1,5 +1,0 @@
-Region: Americas
-Subregion: Caribbean
-LatLng: 14.666667, -61
-Area: 1128
-Population: 378243
