@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolApp", "SchoolApp\SchoolApp.csproj", "{F2E2DCC1-2869-410D-A2A5-1C056A55AD55}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2E2DCC1-2869-410D-A2A5-1C056A55AD55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2E2DCC1-2869-410D-A2A5-1C056A55AD55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2E2DCC1-2869-410D-A2A5-1C056A55AD55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2E2DCC1-2869-410D-A2A5-1C056A55AD55}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2D0C19F2-9E70-49B8-9817-E8047F05B432}
+	EndGlobalSection
+EndGlobal
